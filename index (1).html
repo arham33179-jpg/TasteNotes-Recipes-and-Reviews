@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taste Notes | Home, Recipes, Reviews &amp; About</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="reviews-page">
+  <header>
+    <a class="logo" href="#home">Taste Notes</a>
+    <nav>
+      <a href="#home" data-ref="index.html" aria-current="page">Home</a>
+      <a href="#recipes" data-ref="recipes.html">Recipes</a>
+      <a href="#reviews" data-ref="review.html">Add a review</a>
+      <a href="#about" data-ref="about.html">About us</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home Section (ref: index.html) -->
+    <section id="home" class="hero" data-source="index.html">
+      <div>
+        <h1>Cook it, taste it, write it down.</h1>
+        <p>Taste Notes is a small collection of home recipes and honest reviews. Find something to cook, see how others rated it, and share what you thought.</p>
+        <a class="button" href="#recipes">Browse recipes</a>
+      </div>
+      <img src="food.svg" alt="Illustration of a bowl of pasta with tomato and basil">
+    </section>
+
+    <section aria-labelledby="group-heading" data-source="index.html">
+      <h2 id="group-heading">Our group</h2>
+      <ul>
+        <li>Usman Tariq (260501053)</li>
+        <li>Attiqa Abbasi (260501117)</li>
+        <li>Abdul Arham (260501065)</li>
+      </ul>
+    </section>
+
+    <!-- Recipes Section (ref: recipes.html) -->
+    <section id="recipes" aria-labelledby="recipes-heading" data-source="recipes.html">
+      <h1 id="recipes-heading">Recipes and ratings</h1>
+      <p>Ratings are out of 5. The ratings are made-up samples for our project.</p>
+      <div class="cards">
+        <figure>
+          <img src="images/biryani.jpg" alt="Chicken biryani" loading="lazy">
+          <figcaption>
+            <h2>Chicken biryani</h2>
+            <p>Dinner, 75 min, Medium</p>
+            <p class="rating">Rated 4.8 out of 5</p>
+            <p>Layers of long-grain rice and spiced chicken cooked with yogurt, fried onions, mint and whole spices, then steamed on low heat so the flavours soak in.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/papri-chaat.jpg" alt="Papri chaat" loading="lazy">
+          <figcaption>
+            <h2>Papri chaat</h2>
+            <p>Snack, 15 min, Easy</p>
+            <p class="rating">Rated 4.5 out of 5</p>
+            <p>Crisp fried papri topped with potatoes, chickpeas, cool yogurt, sweet tamarind and green chutneys, and a sprinkle of chaat masala.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/penne.jpg" alt="Eggplant tomato penne" loading="lazy">
+          <figcaption>
+            <h2>Eggplant tomato penne</h2>
+            <p>Lunch, 30 min, Easy</p>
+            <p class="rating">Rated 4.3 out of 5</p>
+            <p>Penne tossed with soft eggplant in a creamy tomato and yogurt sauce, finished with fresh basil.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/omelette.jpg" alt="Vegetable omelette" loading="lazy">
+          <figcaption>
+            <h2>Vegetable omelette</h2>
+            <p>Breakfast, 10 min, Easy</p>
+            <p class="rating">Rated 4.1 out of 5</p>
+            <p>Beaten eggs cooked with chopped onion, tomato, capsicum and green chillies for a fast, filling breakfast.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/kheer.jpg" alt="Kheer" loading="lazy">
+          <figcaption>
+            <h2>Kheer</h2>
+            <p>Dessert, 60 min, Medium</p>
+            <p class="rating">Rated 4.6 out of 5</p>
+            <p>Rice slowly simmered in milk with sugar and cardamom until thick, then topped with almonds and pistachios. Serve warm or chilled.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="scroll">
+        <table>
+          <caption>Recipe guide</caption>
+          <thead>
+            <tr>
+              <th scope="col">Dish</th>
+              <th scope="col">Meal</th>
+              <th scope="col">Time</th>
+              <th scope="col">Difficulty</th>
+              <th scope="col">Rating</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Chicken biryani</th><td>Dinner</td><td>75 min</td><td>Medium</td><td>4.8</td></tr>
+            <tr><th scope="row">Papri chaat</th><td>Snack</td><td>15 min</td><td>Easy</td><td>4.5</td></tr>
+            <tr><th scope="row">Eggplant tomato penne</th><td>Lunch</td><td>30 min</td><td>Easy</td><td>4.3</td></tr>
+            <tr><th scope="row">Vegetable omelette</th><td>Breakfast</td><td>10 min</td><td>Easy</td><td>4.1</td></tr>
+            <tr><th scope="row">Kheer</th><td>Dessert</td><td>60 min</td><td>Medium</td><td>4.6</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Reviews Section (ref: review.html) -->
+    <section id="reviews" aria-labelledby="reviews-heading" data-source="review.html">
+      <h1 id="reviews-heading">Reviews</h1>
+      <article class="review">
+        <h2>Hamza Sheikh <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span></h2>
+        <p>“The biryani was full of flavour and the rice stayed fluffy. My family finished it all.”</p>
+        <p class="dish">Reviewed: Chicken biryani</p>
+      </article>
+      <article class="review">
+        <h2>Mahnoor Khan <span class="stars" role="img" aria-label="4 out of 5 stars">★★★★☆</span></h2>
+        <p>“The chaat was quick to put together. Serve it at once or the papri turns soft.”</p>
+        <p class="dish">Reviewed: Papri chaat</p>
+      </article>
+      <article class="review">
+        <h2>Zainab Malik <span class="stars" role="img" aria-label="4 out of 5 stars">★★★★☆</span></h2>
+        <p>“A nice change from the usual pasta, and the steps were easy to follow.”</p>
+        <p class="dish">Reviewed: Eggplant tomato penne</p>
+      </article>
+      <article class="review">
+        <h2>Hira Iqbal <span class="stars" role="img" aria-label="4 out of 5 stars">★★★★☆</span></h2>
+        <p>“It was ready in ten minutes before class. I would make it again.”</p>
+        <p class="dish">Reviewed: Vegetable omelette</p>
+      </article>
+      <article class="review">
+        <h2>Fatima Noor <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span></h2>
+        <p>“The kheer was creamy and just sweet enough. It was even better cold.”</p>
+        <p class="dish">Reviewed: Kheer</p>
+      </article>
+      <p class="note">These reviews are fictional samples for our project, not real customer testimonials.</p>
+
+      <h2>Add a review</h2>
+      <p>Tell us how your dish turned out. Nothing you type is sent or saved.</p>
+      <form id="reviewForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" type="text">
+        <label for="email">Email</label>
+        <input id="email" type="email">
+        <label for="dish">Recipe</label>
+        <select id="dish">
+          <option value="">Choose a recipe</option>
+          <option>Chicken biryani</option>
+          <option>Papri chaat</option>
+          <option>Eggplant tomato penne</option>
+          <option>Vegetable omelette</option>
+          <option>Kheer</option>
+        </select>
+        <fieldset>
+          <legend>Would you cook it again?</legend>
+          <label><input type="radio" name="again" value="Yes" checked> Yes</label>
+          <label><input type="radio" name="again" value="No"> No</label>
+        </fieldset>
+        <label for="rating">Rating (1 to 5)</label>
+        <input id="rating" type="number" min="1" max="5">
+        <label for="comment">Your review</label>
+        <textarea id="comment" rows="4"></textarea>
+        <button type="submit">Submit review</button>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+
+    <!-- About Section (ref: about.html) -->
+    <section id="about" aria-labelledby="about-heading" data-source="about.html">
+      <h1 id="about-heading">About us</h1>
+      <p>We are a student group who enjoy food. We built Taste Notes to keep simple recipes and fair opinions in one place.</p>
+      <h2>How we review</h2>
+      <ul>
+        <li><strong>Taste:</strong> is the flavour balanced and enjoyable?</li>
+        <li><strong>Ease:</strong> can a beginner follow the recipe?</li>
+        <li><strong>Value:</strong> are the ingredients affordable and easy to find?</li>
+      </ul>
+    </section>
+
+    <!-- Merged Source References -->
+    <section id="references" aria-labelledby="references-heading">
+      <h2 id="references-heading">Merged Page References</h2>
+      <ul>
+        <li><a href="#recipes">Recipes</a> — merged from <code>recipes.html</code></li>
+        <li><a href="#reviews">Reviews &amp; Form</a> — merged from <code>review.html</code></li>
+        <li><a href="#about">About us</a> — merged from <code>about.html</code></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>Taste Notes: recipes and reviews</footer>
+  <script src="script.js"></script>
+</body>
+</html>
